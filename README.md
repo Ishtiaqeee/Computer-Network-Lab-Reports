@@ -32,7 +32,23 @@ result, discussion, conclusion, and the handwritten lab sheet.
   Packet Tracer files are kept in a private repository.
 - These reports are shared for learning and reference. Please do not submit
   them as your own work.
-- Licence: CC BY-NC-ND 4.0
+
+## License
+
+[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+
+This work is licensed under **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)**.
+
+In short, you may:
+- **Share** — copy and redistribute this material in any medium or format
+
+Under these conditions:
+- **Attribution** — you must give appropriate credit to Ishtiaq Ahmed
+- **NonCommercial** — you may not use this material for commercial purposes
+- **NoDerivatives** — if you remix or build upon the material, you may not distribute the modified version
+- You may **not submit this work, in whole or in part, as your own academic submission**
+
+Full license text: [LICENSE](LICENSE) · [creativecommons.org/licenses/by-nc-nd/4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 ## Author
 
